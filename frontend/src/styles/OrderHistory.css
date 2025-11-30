@@ -1,0 +1,98 @@
+.order-history {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+}
+
+.order-history h2 {
+  color: #667eea;
+  font-size: 2.2em;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.order-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.order-header span:first-child {
+  font-weight: 600;
+  color: #333;
+  font-size: 1.1em;
+}
+
+.status {
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-size: 0.9em;
+}
+
+.status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status.processing {
+  background: #cce5ff;
+  color: #004085;
+}
+
+.status.shipped {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+.status.delivered {
+  background: #d4edda;
+  color: #155724;
+}
+
+.order-items {
+  margin: 15px 0;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.order-items div {
+  padding: 5px 0;
+  color: #555;
+}
+
+.order-total {
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #2ecc71;
+  margin-top: 15px;
+}
+
+.order-date {
+  color: #999;
+  font-size: 0.9em;
+  margin-top: 10px;
+}
+
+.no-orders, .no-auth, .loading {
+  text-align: center;
+  padding: 80px 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+  font-size: 1.2em;
+  color: #666;
+}
