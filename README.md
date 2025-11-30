@@ -227,7 +227,7 @@ MIT License - feel free to use this project for learning and portfolio purposes.
 ## 👨‍💻 Developer
 
 **Harsh Naik**  
-[GitHub](https://github.com/HarshNaik081) | [LinkedIn](https://linkedin.com/in/your-profile)
+[GitHub](https://github.com/HarshNaik081) | [LinkedIn]([https://linkedin.com/in/](https://www.linkedin.com/in/harsh-naik-423211287/))
 
 Built with ❤️ using MERN Stack
 
